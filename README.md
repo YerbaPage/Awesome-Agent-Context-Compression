@@ -301,6 +301,7 @@ Compressing context at the embedding or KV-cache level rather than at the text l
 <li><i><b>REMORY: Learning Residual Memory for Context Compaction</b></i>, Xia et al., <a href="https://arxiv.org/abs/2610.11287" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>LatComm: Reusable Context Compression for Latent Communication between Large Language Models</b></i>, Lin et al., <a href="https://arxiv.org/abs/2610.26840" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal</b></i>, Xiao et al., <a href="https://arxiv.org/abs/2610.28612" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>LensVLM: Selective Context Expansion for Compressed Visual Representation of Text</b></i>, Xie et al., <a href="https://arxiv.org/abs/2605.07019" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2026-blue" alt="NeurIPS Badge"></a></li>
 </ul>
 
 ---
@@ -447,6 +448,7 @@ Compressing at the embedding, KV-cache, or visual representation level.
 <li><i><b>REMORY: Learning Residual Memory for Context Compaction</b></i>, Xia et al., <a href="https://arxiv.org/abs/2610.11287" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>LatComm: Reusable Context Compression for Latent Communication between Large Language Models</b></i>, Lin et al., <a href="https://arxiv.org/abs/2610.26840" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal</b></i>, Xiao et al., <a href="https://arxiv.org/abs/2610.28612" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>LensVLM: Selective Context Expansion for Compressed Visual Representation of Text</b></i>, Xie et al., <a href="https://arxiv.org/abs/2605.07019" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2026-blue" alt="NeurIPS Badge"></a></li>
 </ul>
 
 ---
