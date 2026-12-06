@@ -25,6 +25,7 @@ You can also open an issue in this repository for general discussions and sugges
 
 ## 📰 News
 
+- **[2026.12]** Added 20 representative papers first submitted in November–December 2026 on agent context compaction, recoverable memory, multimodal/latent compression, and evaluation (literature search through December 7).
 - **[2026.11]** Added 38 papers first released in September–October 2026 across compression methods, evaluation, and failure analysis (literature search through October 28).
 - **[2026.08]** 🎉 Our survey is accepted to **EMNLP 2026 (Main Conference)**!
 - **[2026.05]** Our survey [*Context Compression for LLM Agents: A Survey of Methods, Failure Modes, and Evaluation*](https://aclanthology.org/2026.emnlp-main.2396/) is released!
@@ -188,6 +189,9 @@ Compressing raw environment observations (HTML pages, code files, tool outputs, 
 <li><i><b>STP-GUI: Spatially-Aware Token Pruning for Efficient Web-GUI Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2610.20390" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal</b></i>, Xiao et al., <a href="https://arxiv.org/abs/2610.28612" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Rivet: Utility-Preserving Context Control for Repository-Level Coding Agents</b></i>, Pan et al., <a href="https://arxiv.org/abs/2610.34967" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Tools Need Not Speak in Text: Latent Context Compression for Agents</b></i> (Coca-Cola), Liu et al., <a href="https://arxiv.org/abs/2611.06500" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/THU-Agent/Coca-cola" target="_blank"><img src="https://img.shields.io/github/stars/THU-Agent/Coca-cola.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents</b></i>, Tan et al., <a href="https://arxiv.org/abs/2611.07976" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### Trajectory Compression
@@ -228,6 +232,20 @@ Compressing the accumulated action–observation history of agent execution trac
 <li><i><b>AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2610.02163" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>ReFold: Training-Free Reversible Inter-Turn Context Folding for Long-Horizon Agents</b></i>, Su et al., <a href="https://arxiv.org/abs/2610.07863" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>CTXAgent - Self-Controlled Context Management of LLM Agents</b></i>, Busch et al., <a href="https://arxiv.org/abs/2610.34425" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2611.06445" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>SpecCompact: Accelerating LLM Agent Context Compaction with Slot-Parallel Semantic Speculative Verification</b></i>, An et al., <a href="https://arxiv.org/abs/2611.06876" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Rethinking Agent Trajectory Compression: A Workflow-Aware Perspective</b></i> (WAAC), Zhuang et al., <a href="https://arxiv.org/abs/2611.08865" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Folio: Recoverable Multi-Resolution Context Folding for Long-Horizon Language Agents</b></i>, Ruan et al., <a href="https://arxiv.org/abs/2611.16627" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>CarryOn: Learning What to Keep in Context for Long-Horizon LLM Agents</b></i>, Li et al., <a href="https://arxiv.org/abs/2611.17808" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls in the Request Queue</b></i>, Ravi et al., <a href="https://arxiv.org/abs/2611.26435" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>DMC-5: Dual-Model Collaboration with Cache-aware Context Compression for Long-horizon Agents</b></i>, Li et al., <a href="https://arxiv.org/abs/2611.30412" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Letting Models Manage Their Own Context: Where We Stand</b></i>, Devoto et al., <a href="https://arxiv.org/abs/2611.34147" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>MMPact: Autonomous Multimodal Context Compaction for LLM Agents</b></i>, Luo et al., <a href="https://arxiv.org/abs/2611.36644" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/UCSB-NLP-Chang/MMPact" target="_blank"><img src="https://img.shields.io/github/stars/UCSB-NLP-Chang/MMPact.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation</b></i>, Xue et al., <a href="https://arxiv.org/abs/2611.41420" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/xxyQwQ/SuffiCE" target="_blank"><img src="https://img.shields.io/github/stars/xxyQwQ/SuffiCE.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2612.01681" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/XMUDeepLIT/Self-Context" target="_blank"><img src="https://img.shields.io/github/stars/XMUDeepLIT/Self-Context.svg?style=social" alt="GitHub stars"></a></li>
 </ul>
 
 ### Plan and Reasoning Compression
@@ -281,6 +299,12 @@ Compressing and managing long-term memory states, knowledge stores, and persiste
 <li><i><b>ECHOES: Seeing Beyond the Current Image via Recursive History Compression and Privileged On-Policy Distillation</b></i>, Guo et al., <a href="https://arxiv.org/abs/2610.22408" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>MemPrice: Online Memory Allocation via Adaptive Pricing for Long-Horizon Agents</b></i>, Zong et al., <a href="https://arxiv.org/abs/2610.24955" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>FlexA-Mem: Budget-Adaptive Agentic Memory for LLM Agents</b></i>, Xu et al., <a href="https://arxiv.org/abs/2610.33274" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents</b></i> (GrepMem), Yang et al., <a href="https://arxiv.org/abs/2611.25123" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management</b></i>, Liu et al., <a href="https://arxiv.org/abs/2611.26427" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/xuyang-liu16/MemFolder" target="_blank"><img src="https://img.shields.io/github/stars/xuyang-liu16/MemFolder.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2612.01681" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/XMUDeepLIT/Self-Context" target="_blank"><img src="https://img.shields.io/github/stars/XMUDeepLIT/Self-Context.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2612.05645" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### Representation-Level Compression
@@ -306,6 +330,10 @@ Compressing context at the embedding or KV-cache level rather than at the text l
 <li><i><b>LensVLM: Selective Context Expansion for Compressed Visual Representation of Text</b></i>, Xie et al., <a href="https://arxiv.org/abs/2605.07019" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2026-blue" alt="NeurIPS Badge"></a></li>
 <li><i><b>MemOnce: A Scalable Memory Architecture for Large Language Models</b></i>, Nie et al., <a href="https://arxiv.org/abs/2611.27973" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
     <a href="https://github.com/Clare-Nie/MemOnce" target="_blank"><img src="https://img.shields.io/github/stars/Clare-Nie/MemOnce.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>Tools Need Not Speak in Text: Latent Context Compression for Agents</b></i> (Coca-Cola), Liu et al., <a href="https://arxiv.org/abs/2611.06500" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/THU-Agent/Coca-cola" target="_blank"><img src="https://img.shields.io/github/stars/THU-Agent/Coca-cola.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>MMPact: Autonomous Multimodal Context Compaction for LLM Agents</b></i>, Luo et al., <a href="https://arxiv.org/abs/2611.36644" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/UCSB-NLP-Chang/MMPact" target="_blank"><img src="https://img.shields.io/github/stars/UCSB-NLP-Chang/MMPact.svg?style=social" alt="GitHub stars"></a></li>
 </ul>
 
 ---
@@ -370,6 +398,20 @@ Using LLMs or specialized models to produce condensed summaries of context segme
 <li><i><b>Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents</b></i>, Min et al., <a href="https://arxiv.org/abs/2610.20927" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>CTXAgent - Self-Controlled Context Management of LLM Agents</b></i>, Busch et al., <a href="https://arxiv.org/abs/2610.34425" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Rivet: Utility-Preserving Context Control for Repository-Level Coding Agents</b></i>, Pan et al., <a href="https://arxiv.org/abs/2610.34967" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2611.06445" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>SpecCompact: Accelerating LLM Agent Context Compaction with Slot-Parallel Semantic Speculative Verification</b></i>, An et al., <a href="https://arxiv.org/abs/2611.06876" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management</b></i>, Liu et al., <a href="https://arxiv.org/abs/2611.26427" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/xuyang-liu16/MemFolder" target="_blank"><img src="https://img.shields.io/github/stars/xuyang-liu16/MemFolder.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls in the Request Queue</b></i>, Ravi et al., <a href="https://arxiv.org/abs/2611.26435" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>DMC-5: Dual-Model Collaboration with Cache-aware Context Compression for Long-horizon Agents</b></i>, Li et al., <a href="https://arxiv.org/abs/2611.30412" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Letting Models Manage Their Own Context: Where We Stand</b></i>, Devoto et al., <a href="https://arxiv.org/abs/2611.34147" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>MMPact: Autonomous Multimodal Context Compaction for LLM Agents</b></i>, Luo et al., <a href="https://arxiv.org/abs/2611.36644" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/UCSB-NLP-Chang/MMPact" target="_blank"><img src="https://img.shields.io/github/stars/UCSB-NLP-Chang/MMPact.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation</b></i>, Xue et al., <a href="https://arxiv.org/abs/2611.41420" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/xxyQwQ/SuffiCE" target="_blank"><img src="https://img.shields.io/github/stars/xxyQwQ/SuffiCE.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2612.01681" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/XMUDeepLIT/Self-Context" target="_blank"><img src="https://img.shields.io/github/stars/XMUDeepLIT/Self-Context.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2612.05645" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### Pruning and Reduction
@@ -403,6 +445,9 @@ Selectively removing less important tokens, segments, or episodes from context.
 <li><i><b>STP-GUI: Spatially-Aware Token Pruning for Efficient Web-GUI Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2610.20390" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal</b></i>, Xiao et al., <a href="https://arxiv.org/abs/2610.28612" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Rivet: Utility-Preserving Context Control for Repository-Level Coding Agents</b></i>, Pan et al., <a href="https://arxiv.org/abs/2610.34967" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents</b></i>, Tan et al., <a href="https://arxiv.org/abs/2611.07976" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Rethinking Agent Trajectory Compression: A Workflow-Aware Perspective</b></i> (WAAC), Zhuang et al., <a href="https://arxiv.org/abs/2611.08865" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>CarryOn: Learning What to Keep in Context for Long-Horizon LLM Agents</b></i>, Li et al., <a href="https://arxiv.org/abs/2611.17808" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### Externalization and Retrieval
@@ -433,6 +478,10 @@ Moving information out of the prompt into external stores and retrieving on dema
 <li><i><b>Agent-Controlled Forgetting for Tool-Using Agents: Reversible Context Curation in Practice</b></i>, Jan-Peter Franke, <a href="https://arxiv.org/abs/2610.10590" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents</b></i>, Lu et al., <a href="https://arxiv.org/abs/2610.18784" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>FlexA-Mem: Budget-Adaptive Agentic Memory for LLM Agents</b></i>, Xu et al., <a href="https://arxiv.org/abs/2610.33274" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Folio: Recoverable Multi-Resolution Context Folding for Long-Horizon Language Agents</b></i>, Ruan et al., <a href="https://arxiv.org/abs/2611.16627" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents</b></i> (GrepMem), Yang et al., <a href="https://arxiv.org/abs/2611.25123" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2612.01681" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/XMUDeepLIT/Self-Context" target="_blank"><img src="https://img.shields.io/github/stars/XMUDeepLIT/Self-Context.svg?style=social" alt="GitHub stars"></a></li>
 </ul>
 
 ### Representation Compression
@@ -458,6 +507,10 @@ Compressing at the embedding, KV-cache, or visual representation level.
 <li><i><b>LensVLM: Selective Context Expansion for Compressed Visual Representation of Text</b></i>, Xie et al., <a href="https://arxiv.org/abs/2605.07019" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2026-blue" alt="NeurIPS Badge"></a></li>
 <li><i><b>MemOnce: A Scalable Memory Architecture for Large Language Models</b></i>, Nie et al., <a href="https://arxiv.org/abs/2611.27973" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
     <a href="https://github.com/Clare-Nie/MemOnce" target="_blank"><img src="https://img.shields.io/github/stars/Clare-Nie/MemOnce.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>Tools Need Not Speak in Text: Latent Context Compression for Agents</b></i> (Coca-Cola), Liu et al., <a href="https://arxiv.org/abs/2611.06500" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/THU-Agent/Coca-cola" target="_blank"><img src="https://img.shields.io/github/stars/THU-Agent/Coca-cola.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>MMPact: Autonomous Multimodal Context Compaction for LLM Agents</b></i>, Luo et al., <a href="https://arxiv.org/abs/2611.36644" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/UCSB-NLP-Chang/MMPact" target="_blank"><img src="https://img.shields.io/github/stars/UCSB-NLP-Chang/MMPact.svg?style=social" alt="GitHub stars"></a></li>
 </ul>
 
 ---
@@ -495,6 +548,8 @@ System-controlled policies apply fixed rules to trigger compression:
 <li><i><b>ReFold: Training-Free Reversible Inter-Turn Context Folding for Long-Horizon Agents</b></i>, Su et al., <a href="https://arxiv.org/abs/2610.07863" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal</b></i>, Xiao et al., <a href="https://arxiv.org/abs/2610.28612" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>FlexA-Mem: Budget-Adaptive Agentic Memory for LLM Agents</b></i>, Xu et al., <a href="https://arxiv.org/abs/2610.33274" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Folio: Recoverable Multi-Resolution Context Folding for Long-Horizon Language Agents</b></i>, Ruan et al., <a href="https://arxiv.org/abs/2611.16627" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls in the Request Queue</b></i>, Ravi et al., <a href="https://arxiv.org/abs/2611.26435" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### External Controller Policies
@@ -517,6 +572,10 @@ External-controller policies delegate the decision to a separate module:
 <li><i><b>StateComp: Learning When to Compress History in Long Horizon Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2609.27298" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.09-red" alt="arXiv Badge"></a></li>
 <li><i><b>ContextRender: From Execution Dependencies to Agent Context</b></i>, Kashmira et al., <a href="https://arxiv.org/abs/2609.37743" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.09-red" alt="arXiv Badge"></a></li>
 <li><i><b>MemPrice: Online Memory Allocation via Adaptive Pricing for Long-Horizon Agents</b></i>, Zong et al., <a href="https://arxiv.org/abs/2610.24955" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents</b></i>, Tan et al., <a href="https://arxiv.org/abs/2611.07976" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Rethinking Agent Trajectory Compression: A Workflow-Aware Perspective</b></i> (WAAC), Zhuang et al., <a href="https://arxiv.org/abs/2611.08865" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>CarryOn: Learning What to Keep in Context for Long-Horizon LLM Agents</b></i>, Li et al., <a href="https://arxiv.org/abs/2611.17808" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>DMC-5: Dual-Model Collaboration with Cache-aware Context Compression for Long-horizon Agents</b></i>, Li et al., <a href="https://arxiv.org/abs/2611.30412" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### Agent-Controlled Policies
@@ -539,6 +598,12 @@ Agent-controlled policies make compression part of the agent's own action space:
 <li><i><b>AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2610.02163" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Agent-Controlled Forgetting for Tool-Using Agents: Reversible Context Curation in Practice</b></i>, Jan-Peter Franke, <a href="https://arxiv.org/abs/2610.10590" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>CTXAgent - Self-Controlled Context Management of LLM Agents</b></i>, Busch et al., <a href="https://arxiv.org/abs/2610.34425" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents</b></i> (GrepMem), Yang et al., <a href="https://arxiv.org/abs/2611.25123" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Letting Models Manage Their Own Context: Where We Stand</b></i>, Devoto et al., <a href="https://arxiv.org/abs/2611.34147" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>MMPact: Autonomous Multimodal Context Compaction for LLM Agents</b></i>, Luo et al., <a href="https://arxiv.org/abs/2611.36644" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/UCSB-NLP-Chang/MMPact" target="_blank"><img src="https://img.shields.io/github/stars/UCSB-NLP-Chang/MMPact.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</b></i>, Wang et al., <a href="https://arxiv.org/abs/2612.01681" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/XMUDeepLIT/Self-Context" target="_blank"><img src="https://img.shields.io/github/stars/XMUDeepLIT/Self-Context.svg?style=social" alt="GitHub stars"></a></li>
 </ul>
 
 ### Learned Policies
@@ -568,6 +633,14 @@ Learned policies optimize compression behavior from data:
 <li><i><b>Context Language Models</b></i>, Shao et al., <a href="https://arxiv.org/abs/2609.37725" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.09-red" alt="arXiv Badge"></a></li>
 <li><i><b>AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2610.02163" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>ECHOES: Seeing Beyond the Current Image via Recursive History Compression and Privileged On-Policy Distillation</b></i>, Guo et al., <a href="https://arxiv.org/abs/2610.22408" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2611.06445" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Tools Need Not Speak in Text: Latent Context Compression for Agents</b></i> (Coca-Cola), Liu et al., <a href="https://arxiv.org/abs/2611.06500" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/THU-Agent/Coca-cola" target="_blank"><img src="https://img.shields.io/github/stars/THU-Agent/Coca-cola.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>CarryOn: Learning What to Keep in Context for Long-Horizon LLM Agents</b></i>, Li et al., <a href="https://arxiv.org/abs/2611.17808" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents</b></i> (GrepMem), Yang et al., <a href="https://arxiv.org/abs/2611.25123" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation</b></i>, Xue et al., <a href="https://arxiv.org/abs/2611.41420" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/xxyQwQ/SuffiCE" target="_blank"><img src="https://img.shields.io/github/stars/xxyQwQ/SuffiCE.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2612.05645" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ---
@@ -601,6 +674,9 @@ Together, these three categories form a temporal failure taxonomy over the compr
 <li><i><b>Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents</b></i>, Min et al., <a href="https://arxiv.org/abs/2610.20927" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>KEEP-Bench: Evaluating Evidence Preservation in Context Compression</b></i>, Man et al., <a href="https://arxiv.org/abs/2610.26827" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents</b></i>, Arshan Dabirsiaghi, <a href="https://arxiv.org/abs/2610.29869" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Do Agents Still Follow the Rules? Benchmarking Rule Compliance under Agent Context Compaction</b></i> (ARCBench), Zha et al., <a href="https://arxiv.org/abs/2611.03223" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks</b></i>, Chen et al., <a href="https://arxiv.org/abs/2611.25673" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>DC-Bench: Does Agent Memory Keep What Decisions Depend On?</b></i>, Oks et al., <a href="https://arxiv.org/abs/2612.01503" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ---
@@ -649,6 +725,9 @@ Coding agents require **high structural fidelity** — compressed context must p
 <li><i><b>Compact-Bench: Measuring What Context Compaction Costs Long-Horizon Coding Agents</b></i>, Sun et al., <a href="https://arxiv.org/abs/2610.31710" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Rivet: Utility-Preserving Context Control for Repository-Level Coding Agents</b></i>, Pan et al., <a href="https://arxiv.org/abs/2610.34967" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>The Hidden Costs of Forgetting: A Study of Trajectory Deletion in Software Engineering Agents</b></i>, Vallecillos-Ruiz et al., <a href="https://arxiv.org/abs/2610.35496" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2611.06445" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching</b></i>, Yang et al., <a href="https://arxiv.org/abs/2611.22238" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks</b></i>, Chen et al., <a href="https://arxiv.org/abs/2611.25673" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### Web & GUI Agents
@@ -691,6 +770,11 @@ Research agents need **high recoverability** — the ability to retrieve externa
 <li><i><b>ZipRL: Adaptive Multi-Turn Context Compression with Hindsight Response Replay</b></i>, Hu et al., <a href="https://arxiv.org/abs/2605.28069" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.05-red" alt="arXiv Badge"></a></li>
 <li><i><b>Context Language Models</b></i>, Shao et al., <a href="https://arxiv.org/abs/2609.37725" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.09-red" alt="arXiv Badge"></a></li>
 <li><i><b>Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents</b></i>, Lu et al., <a href="https://arxiv.org/abs/2610.18784" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory</b></i>, Zhang et al., <a href="https://arxiv.org/abs/2611.06445" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Tools Need Not Speak in Text: Latent Context Compression for Agents</b></i> (Coca-Cola), Liu et al., <a href="https://arxiv.org/abs/2611.06500" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a>
+    <a href="https://github.com/THU-Agent/Coca-cola" target="_blank"><img src="https://img.shields.io/github/stars/THU-Agent/Coca-cola.svg?style=social" alt="GitHub stars"></a></li>
+<li><i><b>QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents</b></i>, Tan et al., <a href="https://arxiv.org/abs/2611.07976" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents</b></i> (GrepMem), Yang et al., <a href="https://arxiv.org/abs/2611.25123" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ### Multi-Agent Systems
@@ -736,6 +820,11 @@ Our survey proposes a four-dimensional evaluation metric system **Q = (D, R, P, 
 <li><i><b>KEEP-Bench: Evaluating Evidence Preservation in Context Compression</b></i>, Man et al., <a href="https://arxiv.org/abs/2610.26827" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>Compact-Bench: Measuring What Context Compaction Costs Long-Horizon Coding Agents</b></i>, Sun et al., <a href="https://arxiv.org/abs/2610.31710" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
 <li><i><b>The Hidden Costs of Forgetting: A Study of Trajectory Deletion in Software Engineering Agents</b></i>, Vallecillos-Ruiz et al., <a href="https://arxiv.org/abs/2610.35496" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Do Agents Still Follow the Rules? Benchmarking Rule Compliance under Agent Context Compaction</b></i> (ARCBench), Zha et al., <a href="https://arxiv.org/abs/2611.03223" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching</b></i>, Yang et al., <a href="https://arxiv.org/abs/2611.22238" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks</b></i>, Chen et al., <a href="https://arxiv.org/abs/2611.25673" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>Letting Models Manage Their Own Context: Where We Stand</b></i>, Devoto et al., <a href="https://arxiv.org/abs/2611.34147" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
+<li><i><b>DC-Bench: Does Agent Memory Keep What Decisions Depend On?</b></i>, Oks et al., <a href="https://arxiv.org/abs/2612.01503" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ---
