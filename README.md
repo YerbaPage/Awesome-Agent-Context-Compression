@@ -323,6 +323,8 @@ Simple but effective strategies that remove or mask parts of the context based o
 <li><i><b>SWE-AGILE: A Software Agent Framework for Efficiently Managing Dynamic Reasoning Context</b></i>, Lian et al., <a href="https://arxiv.org/abs/2604.11716" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.04-red" alt="arXiv Badge"></a></li>
 <li><i><b>CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents</b></i>, Nguyen et al., <a href="https://arxiv.org/abs/2609.26779" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.09-red" alt="arXiv Badge"></a></li>
 <li><i><b>ReFold: Training-Free Reversible Inter-Turn Context Folding for Long-Horizon Agents</b></i>, Su et al., <a href="https://arxiv.org/abs/2610.07863" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals</b></i>, Xie et al., <a href="https://arxiv.org/abs/2502.01025" target="_blank"><img src="https://img.shields.io/badge/NeurIPS-2025-blue" alt="NeurIPS Badge"></a>
+    <a href="https://github.com/ruoyuxie/when-to-stop" target="_blank"><img src="https://img.shields.io/github/stars/ruoyuxie/when-to-stop.svg?style=social" alt="GitHub stars"></a></li>
 </ul>
 
 ### Summarization and Abstraction
