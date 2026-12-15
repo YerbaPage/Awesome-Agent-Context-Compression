@@ -677,6 +677,8 @@ Together, these three categories form a temporal failure taxonomy over the compr
 <li><i><b>Do Agents Still Follow the Rules? Benchmarking Rule Compliance under Agent Context Compaction</b></i> (ARCBench), Zha et al., <a href="https://arxiv.org/abs/2611.03223" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 <li><i><b>CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks</b></i>, Chen et al., <a href="https://arxiv.org/abs/2611.25673" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.11-red" alt="arXiv Badge"></a></li>
 <li><i><b>DC-Bench: Does Agent Memory Keep What Decisions Depend On?</b></i>, Oks et al., <a href="https://arxiv.org/abs/2612.01503" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.12-red" alt="arXiv Badge"></a></li>
+<li><i><b>Lost in Compaction: Evaluating Side-Constraint Loss under Context Compaction</b></i> (COMPINT), Wang et al., <a href="https://arxiv.org/abs/2608.11242" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.08-red" alt="arXiv Badge"></a></li>
+<li><i><b>Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents</b></i> (ConstraintRot), Shiyang Chen, <a href="https://arxiv.org/abs/2606.22528" target="_blank"><img src="https://img.shields.io/badge/arXiv-2026.06-red" alt="arXiv Badge"></a></li>
 </ul>
 
 ---
